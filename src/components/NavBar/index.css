@@ -1,0 +1,71 @@
+.nav-container {
+  background-color: #9796f0;
+  height: 100px;
+  display: flex;
+  justify-content: space-between;
+}
+
+@media screen and (min-width: 767px) {
+  .nav-container {
+    padding: 10px 20px;
+  }
+}
+
+@media screen and (min-width: 768px) {
+  .nav-container {
+    padding: 15px 50px;
+  }
+}
+
+.logo-title-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.emoji-logo {
+  width: 30px;
+  height: 30px;
+  margin-right: 10px;
+}
+
+@media screen and (min-width: 768px) {
+  .emoji-logo {
+    width: 57px;
+    height: 57px;
+    margin-right: 20px;
+  }
+}
+
+.emoji-game-text {
+  color: #ffffff;
+  font-family: 'Roboto';
+  font-size: 18px;
+  font-weight: 500;
+}
+
+@media screen and (min-width: 768px) {
+  .emoji-game-text {
+    font-size: 26px;
+  }
+}
+
+.score-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.score-text {
+  color: #ffffff;
+  font-family: 'Roboto';
+  font-size: 18px;
+  margin-left: 15px;
+}
+
+@media screen and (min-width: 768px) {
+  .score-text {
+    font-size: 26px;
+    padding-left: 16px;
+  }
+}

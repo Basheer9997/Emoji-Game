@@ -1,0 +1,105 @@
+.win-lose-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background-color: #ffffff33;
+  border: 3px solid #ffffff30;
+  border-radius: 18px;
+  width: 80%;
+  padding: 20px 10px;
+}
+
+@media screen and (min-width: 768px) {
+  .win-lose-container {
+    flex-direction: row;
+    justify-content: space-between;
+    padding: 20px 50px 20px 70px;
+  }
+}
+
+.win-lose-img {
+  width: 150px;
+  height: 150px;
+  order: 0;
+}
+
+@media screen and (min-width: 768px) {
+  .win-lose-img {
+    width: 300px;
+    height: 400px;
+    order: 1;
+  }
+}
+.game-status-container {
+  order: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+@media screen and (min-width: 768px) {
+  .game-status-container {
+    order: 0;
+  }
+}
+.game-status-text {
+  color: #ffffff;
+  font-family: 'Roboto';
+  font-size: 32px;
+  font-weight: bold;
+  margin-bottom: 20px;
+}
+
+@media screen and (min-width: 768px) {
+  .game-status-text {
+    font-size: 43;
+    margin-bottom: 30px;
+  }
+}
+.text-label {
+  text-align: center;
+  color: #ffffff;
+  font-family: 'Roboto';
+  font-size: 18px;
+  font-weight: bold;
+  margin: 0px;
+}
+
+@media screen and (min-width: 768px) {
+  .text-label {
+    font-size: 36;
+  }
+}
+
+.score {
+  color: #6a59ff;
+  font-family: 'Roboto';
+  font-size: 32px;
+  font-weight: bold;
+  margin: 0px;
+  text-align: center;
+}
+
+@media screen and (min-width: 768px) {
+  .score {
+    font-size: 48px;
+  }
+}
+
+.Play-again-button {
+  color: #3d3d3d;
+  font-family: 'Roboto';
+  font-size: 16px;
+  font-weight: bold;
+  background-color: #ffce27;
+  border: none;
+  border-radius: 20px;
+  margin: 16px;
+  padding: 16px;
+  padding-right: 24px;
+  padding-left: 24px;
+  outline: none;
+  cursor: pointer;
+}
